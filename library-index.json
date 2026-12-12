@@ -1994,14 +1994,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105920786707984561"
  },
  {
-  "band": "EBM",
-  "name": "Side Effect",
-  "triggers": [
-   "side effect"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105950974984556823"
- },
- {
   "band": "MV",
   "name": "EBM - Meme to Green",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "something real beneath our feet"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131773589409902900"
+ },
+ {
+  "band": "EBM",
+  "name": "Side Effect",
+  "triggers": [
+   "side effect"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131826416979198385"
  }
 ]
