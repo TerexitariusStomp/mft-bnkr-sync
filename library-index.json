@@ -5123,14 +5123,6 @@
  },
  {
   "band": "Biggins",
-  "name": "Down In The Dirt",
-  "triggers": [
-   "down in the dirt"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117678210175389932"
- },
- {
-  "band": "Biggins",
   "name": "Won't Quit",
   "triggers": [
    "won't quit"
@@ -8432,5 +8424,13 @@
    "one road, eyes open"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131833972371997053"
+ },
+ {
+  "band": "Biggins",
+  "name": "Down In The Dirt",
+  "triggers": [
+   "down in the dirt"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131886801950298565"
  }
 ]

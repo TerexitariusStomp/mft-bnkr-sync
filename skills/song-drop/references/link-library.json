@@ -8322,19 +8322,6 @@
     "caption": "\"Dirt Under The Nails\" — War Machine\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2117678210175389932",
-    "translation": "Down In The Dirt",
-    "name": "Down In The Dirt",
-    "triggers": [
-      "down in the dirt"
-    ],
-    "band": "Biggins",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2117678210175389932",
-    "caption": "\"Down In The Dirt\" — Biggins Mcjammin\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2117713439627870477",
     "translation": "Won't Quit",
     "name": "Won't Quit",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2131833972371997053",
     "caption": "\"One Road, Eyes Open\" — Elves of Ballinmoore\npumps itself. plants forests. 🌲💰\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2131886801950298565",
+    "translation": "Down In The Dirt",
+    "name": "Down In The Dirt",
+    "triggers": [
+      "down in the dirt"
+    ],
+    "band": "Biggins",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2131886801950298565",
+    "caption": "\"Down In The Dirt\" — Biggins Mcjammin\nthe only bag that buys itself and grows forests ♻️🌳\n\nMfT"
   }
 ]
