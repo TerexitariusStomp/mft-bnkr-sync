@@ -3674,14 +3674,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111960508328722606"
  },
  {
-  "band": "EBM",
-  "name": "One Road, Eyes Open",
-  "triggers": [
-   "one road, eyes open"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111995772262646019"
- },
- {
   "band": "NN",
   "name": "Last Call Is a Lie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "side effect"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131826416979198385"
+ },
+ {
+  "band": "EBM",
+  "name": "One Road, Eyes Open",
+  "triggers": [
+   "one road, eyes open"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131833972371997053"
  }
 ]
