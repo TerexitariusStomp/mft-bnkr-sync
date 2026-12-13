@@ -5050,14 +5050,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117552382460527011"
  },
  {
-  "band": "HammerTone",
-  "name": "The Wall Still Stands",
-  "triggers": [
-   "the wall still stands"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117592647455969372"
- },
- {
   "band": "WarMachine",
   "name": "Can't Be Stopped",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "hold the deck"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132068011641090358"
+ },
+ {
+  "band": "HammerTone",
+  "name": "The Wall Still Stands",
+  "triggers": [
+   "the wall still stands"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132075553779765469"
  }
 ]
