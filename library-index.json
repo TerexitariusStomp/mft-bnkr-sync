@@ -2050,14 +2050,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106127156065517614"
  },
  {
-  "band": "EBM",
-  "name": "Countless",
-  "triggers": [
-   "countless"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106162339561054713"
- },
- {
   "band": "MV",
   "name": "ddd trade route open",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "every land knows a tyrant"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131954764480905435"
+ },
+ {
+  "band": "EBM",
+  "name": "Countless",
+  "triggers": [
+   "countless"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132007606805770350"
  }
 ]
