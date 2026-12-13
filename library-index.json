@@ -3274,14 +3274,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110546248977571988"
  },
  {
-  "band": "DD",
-  "name": "Every Land Knows A Tyrant",
-  "triggers": [
-   "every land knows a tyrant"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110551250185965900"
- },
- {
   "band": "MV",
   "name": "Work now, dance later - Moon Rasta",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the lord we was looking for"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131947204927537246"
+ },
+ {
+  "band": "DD",
+  "name": "Every Land Knows A Tyrant",
+  "triggers": [
+   "every land knows a tyrant"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131954764480905435"
  }
 ]
