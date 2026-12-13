@@ -1778,14 +1778,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105442635716444302"
  },
  {
-  "band": "DGT",
-  "name": "The Machine Broke Down (The Band Did Not)",
-  "triggers": [
-   "the machine broke down (the band did not)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105462811933446234"
- },
- {
   "band": "MR",
   "name": "Work Now Dance Later vid",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "countless"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132007606805770350"
+ },
+ {
+  "band": "DGT",
+  "name": "The Machine Broke Down (The Band Did Not)",
+  "triggers": [
+   "the machine broke down (the band did not)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132015188970766393"
  }
 ]
