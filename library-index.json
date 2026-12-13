@@ -2042,14 +2042,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106096952257462647"
  },
  {
-  "band": "EBM",
-  "name": "The Lord We Was Looking For",
-  "triggers": [
-   "the lord we was looking for"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106101927733870712"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Small Voices Big Waves",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "plant it brave"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131894362908905520"
+ },
+ {
+  "band": "EBM",
+  "name": "The Lord We Was Looking For",
+  "triggers": [
+   "the lord we was looking for"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131947204927537246"
  }
 ]
