@@ -440,14 +440,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Hold the Deck",
-  "triggers": [
-   "hold the deck"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113686886992486739",
-  "tag": "$MfT"
- },
- {
   "name": "The Soil Remembers",
   "triggers": [
    "the soil remembers"
@@ -933,6 +925,14 @@
    "connect the good"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131584843930574882",
+  "tag": "MfT"
+ },
+ {
+  "name": "Hold the Deck",
+  "triggers": [
+   "hold the deck"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132068011641090358",
   "tag": "MfT"
  }
 ]
