@@ -3538,14 +3538,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111557858252734831"
  },
  {
-  "band": "Myco",
-  "name": "Underground Choir",
-  "triggers": [
-   "underground choir"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111598163123458466"
- },
- {
   "band": "NN",
   "name": "One Clean Drop",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the wall still stands"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132075553779765469"
+ },
+ {
+  "band": "Myco",
+  "name": "Underground Choir",
+  "triggers": [
+   "underground choir"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132128410247815552"
  }
 ]
